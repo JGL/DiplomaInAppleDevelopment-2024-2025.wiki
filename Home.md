@@ -1,6 +1,6 @@
 # Welcome to the 2024/2025 Diploma in Apple Development wiki!
 
-## Apple Diploma internal resources
+## Apple Diploma resources
 
 Please see the [general Creative Computing Institute (CCI) wiki](https://wiki.cci.arts.ac.uk) for lots of resources on what Apple laptop to buy, borrowing equipment, information about the technical team and lots of useful FAQs (Frequently Asked Questions).
 
