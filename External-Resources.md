@@ -62,3 +62,14 @@ The [Apple Design Awards](https://developer.apple.com/design/awards/) are given 
 [Apple Developer Membership comparison](https://developer.apple.com/support/compare-memberships/) - you can develop apps using Xcode using just your (free) AppleID (the same ID you use for the iOS or macOS App Store or Apple Music or Apple TV) but you can also pay £99 a year to be able to release apps on the various app stores. I'm currently investigating getting discounts on the £99 fee.
 
 [Daring Fireball](https://daringfireball.net) - the original and most popular Apple blog.
+
+### Online and offline books
+
+- [Code](https://codehiddenlanguage.com): The Hidden Language of Computer Hardware and Software. Written by [Charles Petzold](https://www.charlespetzold.com).
+- [The Pattern on the Stone](https://en.wikipedia.org/wiki/The_Pattern_on_the_Stone): The Simple Ideas that Make Computers Work. Written by [W. Daniel Hillis](https://longnow.org/people/danny0/).
+- [Dawn of the New Everything](https://www.penguin.co.uk/books/431143/dawn-of-the-new-everything-by-jaron-lanier/9781784701536) by [Jaron Lanier](https://www.jaronlanier.com).
+- [A Biography of the Pixel](http://alvyray.com/DigitalLight/default.htm). Written by [Alvy Ray Smith](http://alvyray.com).
+- [The Nature of Code](https://natureofcode.com/). Written by [Daniel Shiffman](https://thecodingtrain.com/about).
+- [Programming Design Systems](https://programmingdesignsystems.com/introduction/). Written by [Rune Madsen](https://runemadsen.com)
+- [Beyond Resolution](https://beyondresolution.nyc3.digitaloceanspaces.com/Rosa%20Menkman_Beyond%20Resolution_2020.pdf). Written by [Rosa Menkman](https://beyondresolution.info).
+- [Code as a Creative Medium](https://mitpress.mit.edu/9780262542043/code-as-creative-medium/). Written by [Golan Levin](http://www.flong.com) and [Tega Brain](https://tegabrain.com).
