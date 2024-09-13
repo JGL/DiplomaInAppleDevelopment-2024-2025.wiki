@@ -38,7 +38,7 @@
 - What course are you doing at UAL? I'm Professor and Research Leader at CCI, and working on the Apple Diploma
 - Favourite song at the moment? TBC
 - Favourite book at the moment? TBC
-- Favourite artist at the moment:TBC
+- Favourite artist at the moment: TBC
 - Favourite thing to do at the moment: TBC
 
 ## Arin He
@@ -49,7 +49,7 @@
 - What course are you doing at UAL? BA Fine Art at CSM
 - Favourite song at the moment? TBC
 - Favourite book at the moment? TBC
-- Favourite artist at the moment:TBC
+- Favourite artist at the moment: TBC
 - Favourite thing to do at the moment: TBC
 
 ## Xiaoya Gong
@@ -60,7 +60,7 @@
 - What course are you doing at UAL? BA Textile Design at CCW
 - Favourite song at the moment? TBC
 - Favourite book at the moment? TBC
-- Favourite artist at the moment:TBC
+- Favourite artist at the moment: TBC
 - Favourite thing to do at the moment: TBC
 
 ## Glendon Xu
@@ -71,7 +71,7 @@
 - What course are you doing at UAL? BA Graphic and Media Design at LCC
 - Favourite song at the moment? TBC
 - Favourite book at the moment? TBC
-- Favourite artist at the moment:TBC
+- Favourite artist at the moment: TBC
 - Favourite thing to do at the moment: TBC
 
 ## Shelly Galpert
@@ -82,7 +82,7 @@
 - What course are you doing at UAL? BA Animation at LCC
 - Favourite song at the moment? TBC
 - Favourite book at the moment? TBC
-- Favourite artist at the moment:TBC
+- Favourite artist at the moment: TBC
 - Favourite thing to do at the moment: TBC
 
 ## Rosa Dix
@@ -93,7 +93,7 @@
 - What course are you doing at UAL? BA Fashion Imaging and Illustration at LCF
 - Favourite song at the moment? TBC
 - Favourite book at the moment? TBC
-- Favourite artist at the moment:TBC
+- Favourite artist at the moment: TBC
 - Favourite thing to do at the moment: TBC
 
 ## Elsa Farmer
@@ -104,7 +104,7 @@
 - What course are you doing at UAL? BA Graphic Communication Design at CSM
 - Favourite song at the moment? TBC
 - Favourite book at the moment? TBC
-- Favourite artist at the moment:TBC
+- Favourite artist at the moment: TBC
 - Favourite thing to do at the moment: TBC
 
 ## Zaloa Williams
@@ -115,7 +115,7 @@
 - What course are you doing at UAL? BA Journalism at LCC
 - Favourite song at the moment? TBC
 - Favourite book at the moment? TBC
-- Favourite artist at the moment:TBC
+- Favourite artist at the moment: TBC
 - Favourite thing to do at the moment: TBC
 
 ## Idil Hassan
@@ -126,7 +126,7 @@
 - What course are you doing at UAL? User Experience Design at LCC
 - Favourite song at the moment? TBC
 - Favourite book at the moment? TBC
-- Favourite artist at the moment:TBC
+- Favourite artist at the moment: TBC
 - Favourite thing to do at the moment: TBC
 
 ## Ruby Ishola
@@ -137,7 +137,7 @@
 - What course are you doing at UAL? BA Fine Art: Painting at CCW
 - Favourite song at the moment? TBC
 - Favourite book at the moment? TBC
-- Favourite artist at the moment:TBC
+- Favourite artist at the moment: TBC
 - Favourite thing to do at the moment: TBC
 
 ## Bella Bacon
@@ -148,7 +148,7 @@
 - What course are you doing at UAL? BA Fine Art: Painting at CCW
 - Favourite song at the moment? TBC
 - Favourite book at the moment? TBC
-- Favourite artist at the moment:TBC
+- Favourite artist at the moment: TBC
 - Favourite thing to do at the moment: TBC
 
 ## Kailong Ren
@@ -159,7 +159,7 @@
 - What course are you doing at UAL? BA Performance: Design and Practice at CSM
 - Favourite song at the moment? TBC
 - Favourite book at the moment? TBC
-- Favourite artist at the moment:TBC
+- Favourite artist at the moment: TBC
 - Favourite thing to do at the moment: TBC
 
 ## Celina Liu
@@ -170,7 +170,7 @@
 - What course are you doing at UAL? BA Fine Art: Painting at CCW
 - Favourite song at the moment? TBC
 - Favourite book at the moment? TBC
-- Favourite artist at the moment:TBC
+- Favourite artist at the moment: TBC
 - Favourite thing to do at the moment: TBC
 
 ## Jack Brodie
@@ -181,7 +181,7 @@
 - What course are you doing at UAL? BA Graphic Design at CCW
 - Favourite song at the moment? TBC
 - Favourite book at the moment? TBC
-- Favourite artist at the moment:TBC
+- Favourite artist at the moment: TBC
 - Favourite thing to do at the moment: TBC
 
 ## Elliot Strebel
