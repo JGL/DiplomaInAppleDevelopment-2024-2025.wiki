@@ -14,10 +14,10 @@
 - How to you want people to address you? Joel, he/him
 - How are you feeling today? Excited!
 - What course are you doing at UAL? I'm the Course Leader on the Diploma in Apple Development at the Creative Computing Institute
-- Favourite song at the moment? [Blackbox Life Recorder 21f by Aphex Twin](https://www.youtube.com/watch?v=e_Ue_P7vcRE)
-- Favourite book at the moment? [Where the Heart Beats: John Cage, Zen Buddhism, and the Inner Life of Artists](http://wheretheheartbeatsbook.com)
-- Favourite artist at the moment: [Annie Albers](https://www.tate.org.uk/art/artists/anni-albers-3067)
-- Favourite thing to do at the moment: Run! I've been doing my [Couch to 5k](https://www.nhs.uk/live-well/exercise/get-running-with-couch-to-5k/)
+- Favourite song at the moment? [Joy Orbison - flight fm](https://www.youtube.com/watch?v=rsFDOGwkSv8)
+- Favourite book at the moment? [The Dawn of Everything: A New History of Humanity by David Graeber](https://davidgraeber.org/books/the-dawn-of-everything-a-new-history-of-humanity/)
+- Favourite artist at the moment: [Agnes Martin](https://www.tate.org.uk/whats-on/tate-modern/agnes-martin)
+- Favourite thing to do at the moment: Play [Tears of the Kingdom](https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Tears_of_the_Kingdom)
 
 ## Xiaowan Yi 
 
@@ -25,10 +25,10 @@
 - How to you want people to address you? xiaowan (ciao one), she/they
 - How are you feeling today? ☕️💃☕️
 - What course are you doing at UAL? I'm the Associate Lecturer for ML One and Two units on the Diploma in Apple Development at the Creative Computing Institute
-- Favourite song at the moment? [Inspector Norse by Todd Terje](https://youtu.be/gHiqPG0526U)
-- Favourite book at the moment? [The Emotion Machine by Marvin Minsky from MIT Media Lab and MIT AI Lab](https://web.media.mit.edu/~minsky/Introduction.html)
-- Favourite artist at the moment: This is my favorite artwork recently [FOLI (there is no movement without rhythm)](https://youtu.be/lVPLIuBy9CY)
-- Favourite thing to do at the moment: Play drums and jam with lovely people 
+- Favourite song at the moment? TBC
+- Favourite book at the moment? TBC
+- Favourite artist at the moment: TBC
+- Favourite thing to do at the moment: TBC
 
 ## Mick Grierson
 
@@ -36,7 +36,7 @@
 - How to you want people to address you? Mick (He/Him)
 - How are you feeling today? Awesome
 - What course are you doing at UAL? I'm Professor and Research Leader at CCI, and working on the Apple Diploma
-- Favourite song at the moment? Arirang by Laibach 
-- Favourite book at the moment? The Feeling of Life Itself by Christof Koch
-- Favourite artist at the moment: Electric Fire
-- Favourite thing to do at the moment: Jam, create and play 
+- Favourite song at the moment? TBC
+- Favourite book at the moment? TBC
+- Favourite artist at the moment:TBC
+- Favourite thing to do at the moment: TBC
