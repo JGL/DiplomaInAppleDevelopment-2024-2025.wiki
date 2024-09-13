@@ -10,7 +10,7 @@
 
 ## Joel Gethin Lewis 
 
-- aka jgl aka cyber aka [Lucky Magician - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+- aka jgl aka cyber aka Lucky Magician - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 - How to you want people to address you? Joel, he/him
 - How are you feeling today? Excited!
 - What course are you doing at UAL? I'm the Course Leader on the Diploma in Apple Development at the Creative Computing Institute
@@ -32,10 +32,208 @@
 
 ## Mick Grierson
 
-- aka Drunken Desperado - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino
+- aka Drunken Desperado - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
 - How to you want people to address you? Mick (He/Him)
 - How are you feeling today? Awesome
 - What course are you doing at UAL? I'm Professor and Research Leader at CCI, and working on the Apple Diploma
+- Favourite song at the moment? TBC
+- Favourite book at the moment? TBC
+- Favourite artist at the moment:TBC
+- Favourite thing to do at the moment: TBC
+
+## Arin He
+
+- aka TBC - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
+- How to you want people to address you? TBC
+- How are you feeling today? TBC
+- What course are you doing at UAL? BA Fine Art at CSM
+- Favourite song at the moment? TBC
+- Favourite book at the moment? TBC
+- Favourite artist at the moment:TBC
+- Favourite thing to do at the moment: TBC
+
+## Xiaoya Gong
+
+- aka TBC - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
+- How to you want people to address you? TBC
+- How are you feeling today? TBC
+- What course are you doing at UAL? BA Textile Design at CCW
+- Favourite song at the moment? TBC
+- Favourite book at the moment? TBC
+- Favourite artist at the moment:TBC
+- Favourite thing to do at the moment: TBC
+
+## Glendon Xu
+
+- aka TBC - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
+- How to you want people to address you? TBC
+- How are you feeling today? TBC
+- What course are you doing at UAL? BA Graphic and Media Design at LCC
+- Favourite song at the moment? TBC
+- Favourite book at the moment? TBC
+- Favourite artist at the moment:TBC
+- Favourite thing to do at the moment: TBC
+
+## Shelly Galpert
+
+- aka TBC - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
+- How to you want people to address you? TBC
+- How are you feeling today? TBC
+- What course are you doing at UAL? BA Animation at LCC
+- Favourite song at the moment? TBC
+- Favourite book at the moment? TBC
+- Favourite artist at the moment:TBC
+- Favourite thing to do at the moment: TBC
+
+## Rosa Dix
+
+- aka TBC - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
+- How to you want people to address you? TBC
+- How are you feeling today? TBC
+- What course are you doing at UAL? BA Fashion Imaging and Illustration at LCF
+- Favourite song at the moment? TBC
+- Favourite book at the moment? TBC
+- Favourite artist at the moment:TBC
+- Favourite thing to do at the moment: TBC
+
+## Elsa Farmer
+
+- aka TBC - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
+- How to you want people to address you? TBC
+- How are you feeling today? TBC
+- What course are you doing at UAL? BA Graphic Communication Design at CSM
+- Favourite song at the moment? TBC
+- Favourite book at the moment? TBC
+- Favourite artist at the moment:TBC
+- Favourite thing to do at the moment: TBC
+
+## Zaloa Williams
+
+- aka TBC - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
+- How to you want people to address you? TBC
+- How are you feeling today? TBC
+- What course are you doing at UAL? BA Journalism at LCC
+- Favourite song at the moment? TBC
+- Favourite book at the moment? TBC
+- Favourite artist at the moment:TBC
+- Favourite thing to do at the moment: TBC
+
+## Idil Hassan
+
+- aka TBC - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
+- How to you want people to address you? TBC
+- How are you feeling today? TBC
+- What course are you doing at UAL? User Experience Design at LCC
+- Favourite song at the moment? TBC
+- Favourite book at the moment? TBC
+- Favourite artist at the moment:TBC
+- Favourite thing to do at the moment: TBC
+
+## Ruby Ishola
+
+- aka TBC - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
+- How to you want people to address you? TBC
+- How are you feeling today? TBC
+- What course are you doing at UAL? BA Fine Art: Painting at CCW
+- Favourite song at the moment? TBC
+- Favourite book at the moment? TBC
+- Favourite artist at the moment:TBC
+- Favourite thing to do at the moment: TBC
+
+## Bella Bacon
+
+- aka TBC - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
+- How to you want people to address you? TBC
+- How are you feeling today? TBC
+- What course are you doing at UAL? BA Fine Art: Painting at CCW
+- Favourite song at the moment? TBC
+- Favourite book at the moment? TBC
+- Favourite artist at the moment:TBC
+- Favourite thing to do at the moment: TBC
+
+## Kailong Ren
+
+- aka TBC - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
+- How to you want people to address you? TBC
+- How are you feeling today? TBC
+- What course are you doing at UAL? BA Performance: Design and Practice at CSM
+- Favourite song at the moment? TBC
+- Favourite book at the moment? TBC
+- Favourite artist at the moment:TBC
+- Favourite thing to do at the moment: TBC
+
+## Celina Liu
+
+- aka TBC - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
+- How to you want people to address you? TBC
+- How are you feeling today? TBC
+- What course are you doing at UAL? BA Fine Art: Painting at CCW
+- Favourite song at the moment? TBC
+- Favourite book at the moment? TBC
+- Favourite artist at the moment:TBC
+- Favourite thing to do at the moment: TBC
+
+## Jack Brodie
+
+- aka TBC - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
+- How to you want people to address you? TBC
+- How are you feeling today? TBC
+- What course are you doing at UAL? BA Graphic Design at CCW
+- Favourite song at the moment? TBC
+- Favourite book at the moment? TBC
+- Favourite artist at the moment:TBC
+- Favourite thing to do at the moment: TBC
+
+## Elliot Strebel
+
+- aka TBC - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
+- How to you want people to address you? TBC
+- How are you feeling today? TBC
+- What course are you doing at UAL? BA Product and Industrial Design at CSM
+- Favourite song at the moment? TBC
+- Favourite book at the moment? TBC
+- Favourite artist at the moment:TBC
+- Favourite thing to do at the moment: TBC
+
+## Haoqing Si
+
+- aka TBC - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
+- How to you want people to address you? TBC
+- How are you feeling today? TBC
+- What course are you doing at UAL? BA Fine Art at CSM
+- Favourite song at the moment? TBC
+- Favourite book at the moment? TBC
+- Favourite artist at the moment:TBC
+- Favourite thing to do at the moment: TBC
+
+## Luoyan Zhai
+
+- aka TBC - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
+- How to you want people to address you? TBC
+- How are you feeling today? TBC
+- What course are you doing at UAL? BA Fine art at CCW
+- Favourite song at the moment? TBC
+- Favourite book at the moment? TBC
+- Favourite artist at the moment:TBC
+- Favourite thing to do at the moment: TBC
+
+## Bilan Dahir
+
+- aka TBC - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
+- How to you want people to address you? TBC
+- How are you feeling today? TBC
+- What course are you doing at UAL? BA Games Art at LCC
+- Favourite song at the moment? TBC
+- Favourite book at the moment? TBC
+- Favourite artist at the moment:TBC
+- Favourite thing to do at the moment: TBC
+
+## Flynn Wilson
+
+- aka TBC - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
+- How to you want people to address you? TBC
+- How are you feeling today? TBC
+- What course are you doing at UAL? BA Fine Art at CSM
 - Favourite song at the moment? TBC
 - Favourite book at the moment? TBC
 - Favourite artist at the moment:TBC
