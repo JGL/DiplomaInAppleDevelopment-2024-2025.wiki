@@ -1,4 +1,4 @@
-## External resources
+### Apple Textbooks
 
 In the Coding units, we'll begin by working through the official Apple textbook "Develop in Swift Fundamentals", which is part of the [Apple Develop in Swift Curriculum](https://www.apple.com/uk/education/higher-education/app-development/).
 
