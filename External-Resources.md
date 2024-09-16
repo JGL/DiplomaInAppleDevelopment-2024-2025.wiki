@@ -1,5 +1,25 @@
 ## External resources
 
+In the Coding units, we'll begin by working through the official Apple textbook "Develop in Swift Fundamentals", which is part of the [Apple Develop in Swift Curriculum](https://www.apple.com/uk/education/higher-education/app-development/).
+
+* [Download the Develop in Swift Fundamentals for Xcode 13 Student Guide](https://apple.co/developinswiftfundamentals)
+* [Download the Develop in Swift Fundamentals for Xcode 13 Educator aka Teacher Guide](https://apple.co/developinswiftfundamentalstg)
+
+In addition, you should download the projects files for both the Student and Teacher Guides - with the Teacher Guide Keynote files for lectures:
+
+* [Download the Develop in Swift Fundamentals Student Guide project files](https://education-static.apple.com/fundamentals/xcode13/student.zip)
+* [Download the Develop in Swift Fundamentals Teacher Guide project files](https://education-static.apple.com/fundamentals/xcode13/teacher.zip)
+
+Later we will be continuing our work through the [Apple Develop in Swift Curriculum](https://www.apple.com/uk/education/higher-education/app-development/), by working on the final book in the series of three, "Develop in Swift Data Collections"
+
+* [Download the Develop in Swift Data Collections for Xcode 13 Student Guide](https://apple.co/developinswiftdatacollections)
+* [Download the Develop in Swift Data Collections for Xcode 13 Educator aka Teacher Guide](https://apple.co/developinswiftdatacollectionstg)
+
+As before, you should download the projects files for both the Student and Teacher Guides - with the Teacher Guide Keynote files for lectures:
+
+* [Download the Develop in Swift Data Collections Student Guide project files](https://education-static.apple.com/data-collections/xcode13/student.zip)
+* [Download the Develop in Swift Data Collections Teacher Guide project files](https://education-static.apple.com/data-collections/xcode13/teacher.zip)
+
 ### Apps for your MacBook or iPhone or iPad
 
 [Xcode](https://developer.apple.com/xcode/). Xcode is the macOS app that allows you to make other apps for all the Apple platforms: macOS, iOS, iPadOS, tvOS and watchOS. This is where you'll be spending most of your time this year!
