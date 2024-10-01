@@ -47,9 +47,9 @@
 - How to you want people to address you? Arin (she/her)
 - How are you feeling today? First day feeling reliefed and quite hyped! A bit overwhelmed after the lecture but overall in a great mood!
 - What course are you doing at UAL? BA Fine Art at CSM
-- Favourite song at the moment? [Letter to My 13 Year Old Self - Laufey] (https://youtu.be/80Gf35I7n1w?si=eYKjovs8iMdBfffl)
-- Favourite book at the moment? [Babel, Or the Necessity of Violence - R.F.Kuang] (https://annas-archive.org/md5/e5acfecb1d7606209d3426759c2df66b)
-- Favourite artist at the moment: [UVA (sorry Joel)](https://www.uva.co.uk/), [Hiroshi Sugimoto](https://www.sugimotohiroshi.com/artworks), [Takis](https://www.tate.org.uk/art/artists/takis-2019/introducing-takis)
+- Favourite song at the moment? [Letter to My 13 Year Old Self - Laufey](https://youtu.be/80Gf35I7n1w?si=eYKjovs8iMdBfffl)
+- Favourite book at the moment? [Babel, Or the Necessity Of Violence - R. F. Kuang](https://annas-archive.org/md5/e5acfecb1d7606209d3426759c2df66b)
+- Favourite artist at the moment:[UVA (sorry Joel)](https://www.uva.co.uk/) ,[Hiroshi Sugimoto](https://www.sugimotohiroshi.com/artworks), [Takis](https://www.tate.org.uk/art/artists/takis-2019/introducing-takis)
 - Favourite thing to do at the moment: recording musical singing sesh
 
 ## Xiaoya Gong
