@@ -98,14 +98,14 @@
 
 ## Elsa Farmer
 
-- aka TBC - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
-- How to you want people to address you? TBC
-- How are you feeling today? TBC
+- aka Crazy Demon
+- How to you want people to address you? Elsa 
+- How are you feeling today? Eager anticipation
 - What course are you doing at UAL? BA Graphic Communication Design at CSM
-- Favourite song at the moment? TBC
-- Favourite book at the moment? TBC
-- Favourite artist at the moment: TBC
-- Favourite thing to do at the moment: TBC
+- Favourite song at the moment? [Tudo O Que Você Podia Ser - Lô Borges](https://open.spotify.com/track/1oVD2ZhWsiRcFYV6ibWRjP?si=541e086031c849df) 
+- Favourite book at the moment? [A Brief History of Seven Killings - Marlon James](https://www.youtube.com/watch?v=YPuMeVd8vi4)
+- Favourite artist at the moment: [Jasleen Kaur](https://jasleenkaur.co.uk/)
+- Favourite thing to do at the moment: Lift heavy & cook it up 🏋🏻‍♀️
 
 ## Zaloa Williams
 
