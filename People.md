@@ -43,14 +43,14 @@
 
 ## Arin He
 
-- aka TBC - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
-- How to you want people to address you? TBC
-- How are you feeling today? TBC
+- aka Lucky Conqueror - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
+- How to you want people to address you? Arin (she/her)
+- How are you feeling today? First day feeling reliefed and quite hyped! A bit overwhelmed after the lecture but overall in a great mood!
 - What course are you doing at UAL? BA Fine Art at CSM
-- Favourite song at the moment? TBC
-- Favourite book at the moment? TBC
-- Favourite artist at the moment: TBC
-- Favourite thing to do at the moment: TBC
+- Favourite song at the moment? Letter to My 13 Year Old Self - Laufey (https://youtu.be/80Gf35I7n1w?si=eYKjovs8iMdBfffl)
+- Favourite book at the moment? Babel, Or the Necessity of Violence - R.F.Kuang (https://annas-archive.org/md5/e5acfecb1d7606209d3426759c2df66b)
+- Favourite artist at the moment: UVA (sorry Joel), Hiroshi Sugimoto, Takis
+- Favourite thing to do at the moment: recording musical singing sesh
 
 ## Xiaoya Gong
 
