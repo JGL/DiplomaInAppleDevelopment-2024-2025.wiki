@@ -197,14 +197,14 @@
 
 ## Haoqing Si
 
-- aka TBC - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
-- How to you want people to address you? TBC
-- How are you feeling today? TBC
-- What course are you doing at UAL? BA Fine Art at CSM
-- Favourite song at the moment? TBC
+- aka Wacko Observer - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
+- How to you want people to address you? Qing (the last imperial dynasty in Chinese history)
+- How are you feeling today? Stressful yet exciting
+- What course are you doing at UAL? BA Fine Art at CSM 4D
+- Favourite song at the moment? [AUTOMATIC REMIX] (https://www.youtube.com/watch?v=y3YHzWM7DCI)
 - Favourite book at the moment? TBC
-- Favourite artist at the moment:TBC
-- Favourite thing to do at the moment: TBC
+- Favourite artist at the moment:Carey Young/Yoko Ono
+- Favourite thing to do at the moment: sleep and dream zzzz
 
 ## Luoyan Zhai
 
