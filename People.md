@@ -201,7 +201,8 @@
 - How to you want people to address you? Qing (the last imperial dynasty in Chinese history)
 - How are you feeling today? Stressful yet exciting
 - What course are you doing at UAL? BA Fine Art at CSM 4D
-- Favourite song at the moment? [AUTOMATIC REMIX] (https://www.youtube.com/watch?v=y3YHzWM7DCI)
+- Favourite song at the moment? [AUTOMATIC REMIX](https://www.youtube.com/watch?v=y3YHzWM7DCI)
+
 - Favourite book at the moment? TBC
 - Favourite artist at the moment:Carey Young/Yoko Ono
 - Favourite thing to do at the moment: sleep and dream zzzz
