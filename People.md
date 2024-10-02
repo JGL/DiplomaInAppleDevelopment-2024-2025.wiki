@@ -204,7 +204,7 @@
 - Favourite song at the moment? [AUTOMATIC REMIX](https://www.youtube.com/watch?v=y3YHzWM7DCI)
 
 - Favourite book at the moment? TBC
-- Favourite artist at the moment:Carey Young/Yoko Ono
+- Favourite artist at the moment:[Carey Young](https://www.careyyoung.com/works)/Yoko Ono
 - Favourite thing to do at the moment: sleep and dream zzzz
 
 ## Luoyan Zhai
