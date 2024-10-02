@@ -131,14 +131,14 @@
 
 ## Ruby Ishola
 
-- aka TBC - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
-- How to you want people to address you? TBC
-- How are you feeling today? TBC
+- aka bittah specialist - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
+- How to you want people to address you? ruby
+- How are you feeling today? a little cold
 - What course are you doing at UAL? BA Fine Art: Painting at CCW
-- Favourite song at the moment? TBC
-- Favourite book at the moment? TBC
-- Favourite artist at the moment: TBC
-- Favourite thing to do at the moment: TBC
+- Favourite song at the moment? Answers me by Arthur Russel
+- Favourite book at the moment? The death of Vivek oji by Akwaeke Emezi
+- Favourite artist at the moment: Alice Neele
+- Favourite thing to do at the moment: make drawings :D
 
 ## Bella Bacon
 
