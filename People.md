@@ -224,10 +224,10 @@
 - How to you want people to address you? Bilan [she/they]
 - How are you feeling today? Tired, I am _NOT_ a morning person. But otherwise existed.
 - What course are you doing at UAL? BA Games Art at LCC
-- Favourite song at the moment? His World from the ['Sonic the Hedgehog' soundtrack](https://www.youtube.com/watch?v=ej5MN9lPZXw) 
-- Favourite book at the moment? Sonic the Hedgehog comics [Sonic Universe](https://en.wikipedia.org/wiki/Sonic_Universe)
+- Favourite song at the moment? [His World](https://www.youtube.com/watch?v=ej5MN9lPZXw) from the Sonic 06 soundtrack
+- Favourite book at the moment? Sonic the Hedgehog comics – [Sonic Universe](https://en.wikipedia.org/wiki/Sonic_Universe)
 - Favourite artist at the moment: [Kazuya Nuri](https://x.com/nurikazu_?lang=en)
-- Favourite thing to do at the moment: Playing Splatoon 3 [Inkpedia](https://splatoonwiki.org/wiki/Splatoon_3) 
+- Favourite thing to do at the moment: Playing [Splatoon 3](https://splatoonwiki.org/wiki/Splatoon_3) 
 
 ## Flynn Wilson
 
