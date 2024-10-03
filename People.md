@@ -220,14 +220,14 @@
 
 ## Bilan Dahir
 
-- aka TBC - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
-- How to you want people to address you? TBC
-- How are you feeling today? TBC
+- aka Unlucky Lover - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
+- How to you want people to address you? Bilan [she/they]
+- How are you feeling today? Tired, I am _NOT_ a morning person. But otherwise existed.
 - What course are you doing at UAL? BA Games Art at LCC
-- Favourite song at the moment? TBC
-- Favourite book at the moment? TBC
-- Favourite artist at the moment:TBC
-- Favourite thing to do at the moment: TBC
+- Favourite song at the moment? His World from the ['Sonic the Hedgehog' soundtrack](https://www.youtube.com/watch?v=ej5MN9lPZXw) 
+- Favourite book at the moment? Sonic the Hedgehog comics [Sonic Universe](https://en.wikipedia.org/wiki/Sonic_Universe)
+- Favourite artist at the moment: [Kazuya Nuri](https://x.com/nurikazu_?lang=en)
+- Favourite thing to do at the moment: Playing Splatoon 3 [Inkpedia](https://splatoonwiki.org/wiki/Splatoon_3) 
 
 ## Flynn Wilson
 
