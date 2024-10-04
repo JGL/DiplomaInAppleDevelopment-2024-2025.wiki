@@ -10,35 +10,35 @@
 
 ## Team 1
 
-Arin
-Elsa
-Kailong
-Shelly
+1. Arin
+1. Elsa
+1. Kailong
+1. Shelly
 
 ## Team 2
 
-Bella
-Flynn
-Never
-Coco
+1. Bella
+1. Flynn
+1. Never
+1. Coco
 
 ## Team 3
 
-Bilan
-Irene
-Qing
+1. Bilan
+1. Irene
+1. Qing
 
 ## Team 4
 
-Celina
-Jack
-Rosa
+1. Celina
+1. Jack
+1. Rosa
 
 ## Team 5
 
-Elliot
-Kalia
-Ruby
+1. Elliot
+1. Kalia
+1. Ruby
 
 # Individuals:
 
