@@ -291,7 +291,7 @@
 - How to you want people to address you? Didi
 - How are you feeling today? Big Bang
 - What course are you doing at UAL? BA Fine Art 4D at CSM
-- Favourite song at the moment? data.flex, Ryoji Ikeda
+- Favourite song at the moment? data.flex, Ryoji Ikeda, the collab with [Dumb Type](https://dumbtype.com/works/la-biennale-di-venezia/) is amazing > [Dumb Type, OR, 1997](https://www.youtube.com/watch?v=2ZMYPXvR_TU)
 - Favourite book at the moment? TBC
-- Favourite artist at the moment: Yuko Mohri, Mika Rottenberg, Dimitris Papaioannou, Anne Imhof
-- Favourite thing to do at the moment: Thinking about what to eat later
+- Favourite artist at the moment: [Yuko Mohri（Moré Moré Tokyo (Leaky Tokyo)—fieldwork）](https://mohrizm.net/works/more-more-tokyo-leaky-tokyo-fieldwork/), Mika Rottenberg（NoNoseKnows）, [Dimitris Papaioannou](https://www.dimitrispapaioannou.com/en/), [Anne Imhof(‘Faust‘ is an amazing performance)](https://www.youtube.com/watch?v=TCF3buPU670)
+- Favourite thing to do at the moment: be in a daze
