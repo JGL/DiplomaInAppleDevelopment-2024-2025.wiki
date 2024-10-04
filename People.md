@@ -27,6 +27,7 @@
 1. Bilan
 1. Irene
 1. Qing
+1. Didi
 
 ## Team 4
 
@@ -280,6 +281,16 @@
 - How to you want people to address you? Kalia (Kah-lee-ya)
 - How are you feeling today? TBC.. aka always tired
 - What course are you doing at UAL? BA Graphic Design at CCW
+- Favourite song at the moment? TBC
+- Favourite book at the moment? TBC
+- Favourite artist at the moment:TBC
+- Favourite thing to do at the moment: Sleep
+
+## Didi
+- aka TBC - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
+- How to you want people to address you? TBC
+- How are you feeling today? TBC.. aka always tired
+- What course are you doing at UAL? BA Fine Art at CSM
 - Favourite song at the moment? TBC
 - Favourite book at the moment? TBC
 - Favourite artist at the moment:TBC
