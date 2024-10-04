@@ -87,9 +87,9 @@
 
 ## Rosa Dix
 
-- aka TBC - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
-- How to you want people to address you? TBC
-- How are you feeling today? TBC
+- Insane dreamer
+- How to you want people to address you? Rosa
+- How are you feeling today? relaxed 
 - What course are you doing at UAL? BA Fashion Imaging and Illustration at LCF
 - Favourite song at the moment? TBC
 - Favourite book at the moment? TBC
