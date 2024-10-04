@@ -287,11 +287,11 @@
 - Favourite thing to do at the moment: Sleep
 
 ## Didi
-- aka TBC - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
-- How to you want people to address you? TBC
-- How are you feeling today? TBC.. aka always tired
-- What course are you doing at UAL? BA Fine Art at CSM
-- Favourite song at the moment? TBC
+- aka Dynamic Pupil
+- How to you want people to address you? Didi
+- How are you feeling today? Big Bang
+- What course are you doing at UAL? BA Fine Art 4D at CSM
+- Favourite song at the moment? data.flex, Ryoji Ikeda
 - Favourite book at the moment? TBC
-- Favourite artist at the moment:TBC
-- Favourite thing to do at the moment: Sleep
+- Favourite artist at the moment: Yuko Mohri, Mika Rottenberg, Dimitris Papaioannou, Anne Imhof
+- Favourite thing to do at the moment: Thinking about what to eat later
