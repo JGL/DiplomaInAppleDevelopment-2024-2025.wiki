@@ -266,7 +266,7 @@
            BLACK FONDU - [ANOTHER DOMESTIC](https://open.spotify.com/track/34bpAWuXq9b0Fz5j0eyc6K?si=2491cec0b65c4dd2)
 - Favourite book at the moment? Walking Dead Compendium 2 (the comic is nothing like the show) 
 - Favourite artist at the moment: Baron Ueda 
-- Favourite thing to do at the moment: Playing DEADLOCK(the new valve game)
+- Favourite thing to do at the moment: Playing [DEADLOCK](https://store.steampowered.com/app/1422450/Deadlock/) (the new valve game)
 
 ## Samia-kalia Walters
 
