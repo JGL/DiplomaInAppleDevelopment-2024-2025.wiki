@@ -6,6 +6,40 @@
 
 [An amazing playlist from Daniel Shiffman: "Git and GitHub for Poets"](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6ZF9C0YMKuns9sLDzK6zoiV).
 
+# Groups for Spatial One Team project:
+
+## Team 1
+
+Arin
+Elsa
+Kailong
+Shelly
+
+## Team 2
+
+Bella
+Flynn
+Never
+Coco
+
+## Team 3
+
+Bilan
+Irene
+Qing
+
+## Team 4
+
+Celina
+Jack
+Rosa
+
+## Team 5
+
+Elliot
+Kalia
+Ruby
+
 # Individuals:
 
 ## Joel Gethin Lewis 
