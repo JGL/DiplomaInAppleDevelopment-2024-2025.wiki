@@ -295,3 +295,8 @@
 - Favourite book at the moment? TBC
 - Favourite artist at the moment: [Yuko Mohri（Moré Moré Tokyo (Leaky Tokyo)—fieldwork）](https://mohrizm.net/works/more-more-tokyo-leaky-tokyo-fieldwork/), Mika Rottenberg（NoNoseKnows）, [Dimitris Papaioannou](https://www.dimitrispapaioannou.com/en/), [Anne Imhof(‘Faust‘ is an amazing performance)](https://www.youtube.com/watch?v=TCF3buPU670)
 - Favourite thing to do at the moment: be in a daze
+
+## Kailong (somehow my section is gone)
+- Very passionate.
+- Performance: Design and Practice; AKA CSM PDP
+- To be continued ~
