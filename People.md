@@ -258,12 +258,14 @@
 ## Flynn Wilson
 
 - aka Shriekin Wanderer - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
-- How to you want people to address you? TBC
-- How are you feeling today? TBC
+- How to you want people to address you? Flynn/FLINBIN [https://www.youtube.com/@flinbin/]
+- How are you feeling today? deece'
 - What course are you doing at UAL? BA Fine Art at CSM
-- Favourite song at the moment? ANOTHER DOMESTIC - BLACK FONDU
-- Favourite book at the moment? TBC
-- Favourite artist at the moment:TBC
+- Favourite song at the moment? 
+           Paces - feeble little horse [https://open.spotify.com/track/6RiF8SC99TQlhS1HkdM7sF?si=54dbfbaef06e45c9] or 
+           ANOTHER DOMESTIC - Black Fondu [https://open.spotify.com/track/34bpAWuXq9b0Fz5j0eyc6K?si=2491cec0b65c4dd2]
+- Favourite book at the moment? Walking Dead Compendium 2 (the comic is nothing like the show) 
+- Favourite artist at the moment: Baron Ueda
 - Favourite thing to do at the moment: Playing DEADLOCK(the new valve game)
 
 ## Samia-kalia Walters
