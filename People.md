@@ -186,14 +186,14 @@
 
 ## Elliot Strebel
 
-- aka TBC - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
-- How to you want people to address you? TBC
-- How are you feeling today? TBC
-- What course are you doing at UAL? BA Product and Industrial Design at CSM
-- Favourite song at the moment? TBC
-- Favourite book at the moment? TBC
-- Favourite artist at the moment:TBC
-- Favourite thing to do at the moment: TBC
+- aka TBC - ProfoundOverlord
+- How to you want people to address you?: Elliot
+- How are you feeling today: Decent
+- What course are you doing at UAL?: BA Product and Industrial Design at CSM
+- Favourite song at the moment?: "I had some help" - Post Malone
+- Favourite book at the moment?: Don't like books (read the financial times tho)
+- Favourite artist at the moment: N/A
+- Favourite thing to do at the moment: Sit down In silence in the garden and read a the financial times.
 
 ## Haoqing Si
 
