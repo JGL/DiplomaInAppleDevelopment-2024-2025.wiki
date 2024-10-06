@@ -285,7 +285,7 @@
 - How are you feeling today? Big Bang
 - What course are you doing at UAL? BA Fine Art 4D at CSM
 - Favourite song at the moment? [data.flex, Ryoji Ikeda](https://open.spotify.com/track/4m1Zhdkgus951NQiKb3uFV?autoplay=true) >the collab with [Dumb Type](https://dumbtype.com/works/la-biennale-di-venezia/) is amazing > [Dumb Type, OR, 1997](https://www.youtube.com/watch?v=2ZMYPXvR_TU)
-- Favourite book at the moment? TBC
+- Favourite book at the moment? (Nice Paper I read)Hito Steyerl, [Politics of Art: Contemporary Art and the Transition to Post-Democracy](https://www.e-flux.com/journal/21/67696/politics-of-art-contemporary-art-and-the-transition-to-post-democracy/)
 - Favourite artist at the moment: [Yuko Mohri（Moré Moré Tokyo (Leaky Tokyo)—fieldwork）](https://mohrizm.net/works/more-more-tokyo-leaky-tokyo-fieldwork/), Mika Rottenberg（NoNoseKnows）, [Dimitris Papaioannou](https://www.dimitrispapaioannou.com/en/), [Anne Imhof(‘Faust‘ is an amazing performance)](https://www.youtube.com/watch?v=TCF3buPU670)
 - Favourite thing to do at the moment: be in a daze
 
