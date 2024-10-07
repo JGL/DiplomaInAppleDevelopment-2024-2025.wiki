@@ -244,7 +244,7 @@
 - Favourite artist at the moment:TBC
 - Favourite thing to do at the moment: TBC
 
-## Bilan Dahir
+## Awo-Bilan Dahir
 
 - aka Unlucky Lover - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
 - How to you want people to address you? Bilan [she/they]
