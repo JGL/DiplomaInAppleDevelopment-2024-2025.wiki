@@ -89,7 +89,7 @@
 
 ## Xiaoya Gong
 
-- aka carbohydrates Eater - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
+- aka Carbohydrates Eater - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
 - How to you want people to address you? Coco
 - How are you feeling today? Amazing
 - What course are you doing at UAL? BA Textile Design at CCW
