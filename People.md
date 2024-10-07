@@ -111,14 +111,14 @@
 
 ## Shelly Galpert
 
-- aka TBC - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
-- How to you want people to address you? TBC
+- aka B-loved Dreamer - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
+- How to you want people to address you? shelly
 - How are you feeling today? TBC
 - What course are you doing at UAL? BA Animation at LCC
-- Favourite song at the moment? TBC
-- Favourite book at the moment? TBC
-- Favourite artist at the moment: TBC
-- Favourite thing to do at the moment: TBC
+- Favourite song at the moment? [body and mind by girl in red](https://www.youtube.com/watch?v=Fx5LRFW8GrQ)
+- Favourite book at the moment? [sorcery of thorns by Margaret Rogerson](https://www.goodreads.com/book/show/42201395-sorcery-of-thorns)
+- Favourite artist at the moment: Ofra Haza
+- Favourite thing to do at the moment: Cook food
 
 ## Rosa Dix
 
