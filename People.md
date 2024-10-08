@@ -79,14 +79,14 @@
 
 ## Jane Shim
 
-- aka ? - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
-- How to you want people to address you? TBC
-- How are you feeling today? TBC
-- What course are you doing at UAL? ?
-- Favourite song at the moment? ?
-- Favourite book at the moment? ?
-- Favourite artist at the moment: ?
-- Favourite thing to do at the moment: ?
+- aka cola lover - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
+- How to you want people to address you? Jane
+- How are you feeling today? feeling great!
+- What course are you doing at UAL? ? Textile Design at CCW
+- Favourite song at the moment? ? Summer in California - Johnny Stimson
+- Favourite book at the moment? ? Sapiens - Yuval Noah Harari
+- Favourite artist at the moment: ? Mark Rothko
+- Favourite thing to do at the moment: watching YouTube in bed 
 
 ## Arin He
 
