@@ -2,7 +2,7 @@ Tutorials are one-to-one meetings between academic staff and students to cover a
 
 Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https://ual-cci.slack.com) and will be 20 minutes long. Please find a detailed schedule below:
 
-~~## Monday 7th October 2024 (week 41 of 52)~~
+## ~~Monday 7th October 2024 (week 41 of 52)~~
 
 1. ~~1030-1050: Arin~~
 2. ~~1100-1120: Bella~~
