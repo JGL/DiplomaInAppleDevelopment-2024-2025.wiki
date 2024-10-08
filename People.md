@@ -76,6 +76,17 @@
 - Favourite artist at the moment: TBC
 - Favourite thing to do at the moment: TBC
 
+## Jane Shim
+
+- aka ? - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
+- How to you want people to address you? TBC
+- How are you feeling today? TBC
+- What course are you doing at UAL? ?
+- Favourite song at the moment? ?
+- Favourite book at the moment? ?
+- Favourite artist at the moment: ?
+- Favourite thing to do at the moment: ?
+
 ## Arin He
 
 - aka Lucky Conqueror - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
