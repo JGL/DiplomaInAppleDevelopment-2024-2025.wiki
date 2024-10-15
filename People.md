@@ -12,7 +12,6 @@
 
 1. Arin
 1. Elsa
-1. Kailong
 1. Shelly
 
 ## Team 2
@@ -25,9 +24,7 @@
 ## Team 3
 
 1. Bilan
-1. Irene
 1. Qing
-1. Didi
 
 ## Team 4
 
@@ -199,19 +196,6 @@
 - Favourite artist at the moment: TBC
 - Favourite thing to do at the moment: TBC
 
-
-
-## Celina Liu
-
-- aka TBC - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
-- How to you want people to address you? Celina
-- How are you feeling today? ど⁰̷̴͈꒨⁰̷̴͈う
-- What course are you doing at UAL? BA Fine Art: Painting at CCW
-- Favourite song at the moment? TBC
-- Favourite book at the moment? TBC
-- Favourite artist at the moment: Yoshitomo Nara
-- Favourite thing to do at the moment: Sleep zZ
-
 ## Jack Brodie
 
 - aka TBC - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
@@ -225,7 +209,7 @@
 
 ## Elliot Strebel
 
-- aka TBC - ProfoundOverlord
+- aka Profound Overlord
 - How to you want people to address you?: Elliot
 - How are you feeling today: Decent
 - What course are you doing at UAL?: BA Product and Industrial Design at CSM
@@ -236,26 +220,14 @@
 
 ## Haoqing Si
 
-- aka Wacko Observer - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
+- aka Wacko Observer
 - How to you want people to address you? Qing (the last imperial dynasty in Chinese history)
 - How are you feeling today? Stressful yet exciting
 - What course are you doing at UAL? BA Fine Art at CSM 4D
 - Favourite song at the moment? [AUTOMATIC REMIX](https://www.youtube.com/watch?v=y3YHzWM7DCI)
-
 - Favourite book at the moment? TBC
 - Favourite artist at the moment:[Carey Young](https://www.careyyoung.com/works)/Yoko Ono
 - Favourite thing to do at the moment: sleep and dream zzzz
-
-## Luoyan Zhai
-
-- aka TBC - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
-- How to you want people to address you? Irene
-- How are you feeling today? TBC
-- What course are you doing at UAL? BA Fine art at CCW
-- Favourite song at the moment? TBC
-- Favourite book at the moment? TBC
-- Favourite artist at the moment:TBC
-- Favourite thing to do at the moment: TBC
 
 ## Awo-Bilan Dahir
 
@@ -274,9 +246,7 @@
 - How to you want people to address you? Flynn/ [FLINBIN](https://www.youtube.com/@flinbin)
 - How are you feeling today? deece'
 - What course are you doing at UAL? BA Fine Art at CSM
-- Favourite song at the moment? 
-           Feeble Little Horse - [Paces](https://open.spotify.com/track/6RiF8SC99TQlhS1HkdM7sF?si=54dbfbaef06e45c9) or 
-           BLACK FONDU - [ANOTHER DOMESTIC](https://open.spotify.com/track/34bpAWuXq9b0Fz5j0eyc6K?si=2491cec0b65c4dd2)
+- Favourite song at the moment? Feeble Little Horse - [Paces](https://open.spotify.com/track/6RiF8SC99TQlhS1HkdM7sF?si=54dbfbaef06e45c9) or BLACK FONDU - [ANOTHER DOMESTIC](https://open.spotify.com/track/34bpAWuXq9b0Fz5j0eyc6K?si=2491cec0b65c4dd2)
 - Favourite book at the moment? Walking Dead Compendium 2 (the comic is nothing like the show) 
 - Favourite artist at the moment: Baron Ueda 
 - Favourite thing to do at the moment: Playing [DEADLOCK](https://store.steampowered.com/app/1422450/Deadlock/) (the new valve game)
@@ -291,18 +261,3 @@
 - Favourite book at the moment? TBC
 - Favourite artist at the moment:TBC
 - Favourite thing to do at the moment: Sleep
-
-## Didi
-- aka Dynamic Pupil
-- How to you want people to address you? Didi
-- How are you feeling today? Big Bang
-- What course are you doing at UAL? BA Fine Art 4D at CSM
-- Favourite song at the moment? [data.flex, Ryoji Ikeda](https://open.spotify.com/track/4m1Zhdkgus951NQiKb3uFV?autoplay=true) >the collab with [Dumb Type](https://dumbtype.com/works/la-biennale-di-venezia/) > [Dumb Type, OR, 1997](https://www.youtube.com/watch?v=2ZMYPXvR_TU)
-- Favourite book at the moment? (Paper)Hito Steyerl, [Politics of Art: Contemporary Art and the Transition to Post-Democracy](https://www.e-flux.com/journal/21/67696/politics-of-art-contemporary-art-and-the-transition-to-post-democracy/)
-- Favourite artist at the moment: [Yuko Mohri（Moré Moré Tokyo (Leaky Tokyo)—fieldwork）](https://mohrizm.net/works/more-more-tokyo-leaky-tokyo-fieldwork/), Mika Rottenberg（NoNoseKnows）, [Dimitris Papaioannou](https://www.dimitrispapaioannou.com/en/), [Anne Imhof(‘Faust‘)](https://www.youtube.com/watch?v=TCF3buPU670)
-- Favourite thing to do at the moment: no
-
-## Kailong (somehow my section is gone)
-- Very passionate.
-- Performance: Design and Practice; AKA CSM PDP
-- To be continued ~
