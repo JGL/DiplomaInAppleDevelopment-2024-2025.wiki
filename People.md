@@ -28,7 +28,6 @@
 
 ## Team 4
 
-1. Celina
 1. Jack
 1. Rosa
 1. Jane
