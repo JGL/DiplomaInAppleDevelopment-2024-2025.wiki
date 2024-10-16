@@ -28,7 +28,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 
 ## Monday 4th November 2024 (week 45 of 52)
 
-1. 1030-1050: Jane
+1. 1030-1050: Idil
 2. 1100-1120: Arin
 3. 1130-1150: Bella
 4. 1200-1220: Bilan
@@ -52,7 +52,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 
 ## Monday 25th November 2024 (week 48 of 52)
 
-1. 1030-1050: Jane
+1. 1030-1050: Idil
 2. 1100-1120: Arin
 3. 1130-1150: Bella
 4. 1200-1220: Bilan
@@ -76,7 +76,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 
 ## Monday 20th January 2025 (week 4 of 52)
 
-1. 1030-1050: Jane
+1. 1030-1050: Idil
 2. 1100-1120: Arin
 3. 1130-1150: Bella
 4. 1200-1220: Bilan
@@ -100,7 +100,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 
 ## Monday 24th February 2025 (week 9 of 52)
 
-1. 1030-1050: Jane
+1. 1030-1050: Idil
 2. 1100-1120: Arin
 3. 1130-1150: Bella
 4. 1200-1220: Bilan
@@ -124,7 +124,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 
 ## Monday 17th March 2025 (week 12 of 52)
 
-1. 1030-1050: Jane
+1. 1030-1050: Idil
 2. 1100-1120: Arin
 3. 1130-1150: Bella
 4. 1200-1220: Bilan
@@ -148,7 +148,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 
 ## Monday 12th May 2025 (week 20 of 52)
 
-1. 1030-1050: Jane
+1. 1030-1050: Idil
 2. 1100-1120: Arin
 3. 1130-1150: Bella
 4. 1200-1220: Bilan
@@ -172,7 +172,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 
 ## Monday 9th June 2025 (week 24 of 52)
 
-1. 1030-1050: Jane
+1. 1030-1050: Idil
 2. 1100-1120: Arin
 3. 1130-1150: Bella
 4. 1200-1220: Bilan
