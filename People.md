@@ -25,14 +25,10 @@
 
 1. Bilan
 1. Qing
-
-## Team 4
-
 1. Jack
 1. Rosa
-1. Jane
 
-## Team 5
+## Team 4
 
 1. Elliot
 1. Kalia
@@ -73,17 +69,6 @@
 - Favourite book at the moment? TBC
 - Favourite artist at the moment: TBC
 - Favourite thing to do at the moment: TBC
-
-## Jane Shim
-
-- aka cola lover - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
-- How to you want people to address you? Jane
-- How are you feeling today? feeling great!
-- What course are you doing at UAL? ? Textile Design at CCW
-- Favourite song at the moment? ? Summer in California - Johnny Stimson
-- Favourite book at the moment? ? Sapiens - Yuval Noah Harari
-- Favourite artist at the moment: ? Mark Rothko
-- Favourite thing to do at the moment: watching YouTube in bed 
 
 ## Arin He
 
