@@ -16,7 +16,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 2. 1100-1120: Flynn
 3. 1130-1150: Jack
 4. 1200-1220: Kalia
-5. 1230-1250: Never
+5. 1230-1250: Ezra
 
 ## Monday 28th October 2024 (week 44 of 52)
 
@@ -40,7 +40,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 2. 1100-1120: Flynn
 3. 1130-1150: Jack
 4. 1200-1220: Kalia
-5. 1230-1250: Never
+5. 1230-1250: Ezra
 
 ## Monday 18th November 2024 (week 47 of 52)
 
@@ -64,7 +64,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 2. 1100-1120: Flynn
 3. 1130-1150: Jack
 4. 1200-1220: Kalia
-5. 1230-1250: Never
+5. 1230-1250: Ezra
 
 ## Monday 13th January 2025 (week 3 of 52)
 
@@ -88,7 +88,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 2. 1100-1120: Flynn
 3. 1130-1150: Jack
 4. 1200-1220: Kalia
-5. 1230-1250: Never
+5. 1230-1250: Ezra
 
 ## Monday 17th February 2025 (week 8 of 52)
 
@@ -112,7 +112,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 2. 1100-1120: Flynn
 3. 1130-1150: Jack
 4. 1200-1220: Kalia
-5. 1230-1250: Never
+5. 1230-1250: Ezra
 
 ## Monday 10th March 2025 (week 11 of 52)
 
@@ -136,7 +136,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 2. 1100-1120: Flynn
 3. 1130-1150: Jack
 4. 1200-1220: Kalia
-5. 1230-1250: Never
+5. 1230-1250: Ezra
 
 ## Monday 28th April 2025 (week 18 of 52)
 
@@ -160,7 +160,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 2. 1100-1120: Flynn
 3. 1130-1150: Jack
 4. 1200-1220: Kalia
-5. 1230-1250: Never
+5. 1230-1250: Ezra
 
 ## Monday 2nd June 2025 (week 23 of 52)
 
@@ -184,4 +184,4 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 2. 1100-1120: Flynn
 3. 1130-1150: Jack
 4. 1200-1220: Kalia
-5. 1230-1250: Never
+5. 1230-1250: Ezra
