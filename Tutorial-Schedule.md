@@ -10,13 +10,13 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 4. ~~1200-1220: Celina~~
 5. ~~1230-1250: Elliot~~
 
-## Monday 21st October 2024 (week 43 of 52)
+## ~~Monday 21st October 2024 (week 43 of 52)~~
 
-1. 1030-1050: Elsa
-2. 1100-1120: Flynn
-3. 1130-1150: Jack
-4. 1200-1220: Kalia
-5. 1230-1250: Ezra
+1. ~~1030-1050: Elsa~~
+2. ~~1100-1120: Flynn~~
+3. ~~1130-1150: Jack~~
+4. ~~1200-1220: Kalia~~
+5. ~~1230-1250: Ezra~~
 
 ## Monday 28th October 2024 (week 44 of 52)
 
