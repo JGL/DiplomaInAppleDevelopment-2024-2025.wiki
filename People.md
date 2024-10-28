@@ -111,7 +111,7 @@
 - What course are you doing at UAL? BA Animation at LCC
 - Favourite song at the moment? [body and mind by girl in red](https://www.youtube.com/watch?v=Fx5LRFW8GrQ)
 - Favourite book at the moment? [sorcery of thorns by Margaret Rogerson](https://www.goodreads.com/book/show/42201395-sorcery-of-thorns)
-- Favourite artist at the moment: Ofra Haza
+- Favourite artist at the moment: [Ofra Haza](https://en.wikipedia.org/wiki/Ofra_Haza)
 - Favourite thing to do at the moment: Cook food
 
 ## Rosa Dix
