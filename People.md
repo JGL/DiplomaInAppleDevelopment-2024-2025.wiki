@@ -87,9 +87,9 @@
 - How to you want people to address you? Coco
 - How are you feeling today? Amazing
 - What course are you doing at UAL? BA Textile Design at CCW
-- Favourite song at the moment? Officially Missing You - Tamia 
-- Favourite book at the moment? Red Rose, White Rose - Eileen Chang
-- Favourite artist at the moment: Khalil Fong
+- Favourite song at the moment? [Officially Missing You - Tamia](https://www.youtube.com/watch?v=HeK1zQFJtXE)
+- Favourite book at the moment? [Red Rose, White Rose - Eileen Chang](https://en.wikipedia.org/wiki/Red_Rose,_White_Rose_(novella))
+- Favourite artist at the moment: [Khalil Fong](https://en.wikipedia.org/wiki/Khalil_Fong)
 - Favourite thing to do at the moment: Laying Around
 
 ## Glendon Xu
