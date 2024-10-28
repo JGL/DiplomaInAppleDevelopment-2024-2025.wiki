@@ -164,9 +164,9 @@
 - How to you want people to address you? ruby
 - How are you feeling today? a little cold
 - What course are you doing at UAL? BA Fine Art: Painting at CCW
-- Favourite song at the moment? Answers me by Arthur Russel
-- Favourite book at the moment? The death of Vivek oji by Akwaeke Emezi
-- Favourite artist at the moment: Alice Neele
+- Favourite song at the moment? [Answers me by Arthur Russell](https://www.youtube.com/watch?v=VBJZ0t2avpI)
+- Favourite book at the moment? [The death of Vivek Oji by Akwaeke Emezi](https://en.wikipedia.org/wiki/The_Death_of_Vivek_Oji)
+- Favourite artist at the moment: [Alice Neel](https://www.aliceneel.com)
 - Favourite thing to do at the moment: make drawings :D
 
 ## Bella Bacon
