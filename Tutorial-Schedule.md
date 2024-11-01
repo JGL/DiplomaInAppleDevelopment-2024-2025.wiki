@@ -18,13 +18,13 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 4. ~~1200-1220: Kalia~~
 5. ~~1230-1250: Ezra~~
 
-## Monday 28th October 2024 (week 44 of 52)
+## ~~Monday 28th October 2024 (week 44 of 52)~~
 
-1. 1030-1050: Qing
-2. 1100-1120: Rosa
-3. 1130-1150: Ruby
-4. 1200-1220: Shelly
-5. 1230-1250: Coco
+1. ~~1030-1050: Qing~~
+2. ~~1100-1120: Rosa~~
+3. ~~1130-1150: Ruby~~
+4. ~~1200-1220: Shelly~~
+5. ~~1230-1250: Coco~~
 
 ## Monday 4th November 2024 (week 45 of 52)
 
