@@ -239,9 +239,9 @@
 
 - aka Respected Warrior
 - How to you want people to address you? Kalia (Kah-lee-ya)
-- How are you feeling today? always tired!
+- How are you feeling today? good.
 - What course are you doing at UAL? BA Graphic Design at Camberwell
-- Favourite song at the moment? TBC
-- Favourite book at the moment? TBC
-- Favourite artist at the moment:TBC
+- Favourite song at the moment? Whoa by Snoh Aalegra (https://youtu.be/rzRh6Eon5DQ?si=VDODbnz6pg6sr-JP)
+- Favourite book at the moment? TBC - haven't found a favourite book yet..
+- Favourite artist at the moment: Nigel Xavier
 - Favourite thing to do at the moment: Sleep
