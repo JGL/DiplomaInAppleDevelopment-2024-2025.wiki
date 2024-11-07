@@ -169,16 +169,17 @@
 - Favourite artist at the moment: [Alice Neel](https://www.aliceneel.com)
 - Favourite thing to do at the moment: make drawings :D
 
+
 ## Bella Bacon
 
-- aka TBC - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
-- How to you want people to address you? TBC
-- How are you feeling today? TBC
-- What course are you doing at UAL? BA Fine Art: Painting at CCW
-- Favourite song at the moment? TBC
-- Favourite book at the moment? TBC
-- Favourite artist at the moment: TBC
-- Favourite thing to do at the moment: TBC
+- aka Gentlemen Artist
+- How to you want people to address you? Bella
+- How are you feeling today? Good :)
+- What course are you doing at UAL? BA Fine Art; Painting at Camberwell
+- Favourite song at the moment? Killing me softly with his song by The fugees and lauryn Hill
+- Favourite book at the moment? All that glitters by Orlando Bloom
+- Favourite artist at the moment: George Ruoy
+- Favourite thing to do at the moment: Paint ! 
 
 ## Jack Brodie
 
@@ -245,14 +246,3 @@
 - Favourite book at the moment? TBC - haven't found a favourite book yet..
 - Favourite artist at the moment: Nigel Xavier
 - Favourite thing to do at the moment: Sleep
-
-## Bella Bacon
-
-- aka Gentlemen Artist
-- How to you want people to address you? Bella
-- How are you feeling today? Good :)
-- What course are you doing at UAL? BA Fine Art; Painting at Camberwell
-- Favourite song at the moment? Killing me softly with his song by The fugees and lauryn Hill
-- Favourite book at the moment? All that glitters by Orlando Bloom
-- Favourite artist at the moment: George Ruoy
-- Favourite thing to do at the moment: Paint ! 
