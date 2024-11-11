@@ -21,14 +21,14 @@
 1. Ezra
 1. Coco
 
-## Team 3
+## Team 3 - Virtual Pet
 
 1. Bilan
 1. Qing
 1. Jack
 1. Rosa
 
-## Team 4
+## Team 4 - Spatial Wardrobe
 
 1. Elliot
 1. Kalia
