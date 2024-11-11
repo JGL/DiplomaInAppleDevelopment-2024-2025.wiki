@@ -186,7 +186,7 @@
 - aka TBC - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
 - How to you want people to address you? TBC
 - How are you feeling today? TBC
-- What course are you doing at UAL? BA Graphic Design at CCW
+- What course are you doing at UAL? BA Graphic Design at Camberwell
 - Favourite song at the moment? TBC
 - Favourite book at the moment? TBC
 - Favourite artist at the moment: TBC
