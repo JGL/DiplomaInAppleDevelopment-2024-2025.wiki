@@ -36,11 +36,11 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 
 ## Monday 11th November 2024 (week 46 of 52)
 
-1. 1030-1050: Elsa
-2. 1100-1120: Flynn
-3. 1130-1150: Jack
-4. 1200-1220: Kalia
-5. 1230-1250: Ezra
+1. ~~1030-1050: Elsa~~
+2. ~~1100-1120: Flynn~~
+3. ~~1130-1150: Jack~~
+4. ~~1200-1220: Kalia~~
+5. ~~1230-1250: Ezra~~
 
 ## Monday 18th November 2024 (week 47 of 52)
 
