@@ -8,13 +8,13 @@
 
 # Groups for Spatial One Team project:
 
-## Team 1
+## Team 1 - Learn Tai Chi
 
 1. Arin
 1. Elsa
 1. Shelly
 
-## Team 2
+## Team 2 - Pack it up / Organisation
 
 1. Bella
 1. Flynn
