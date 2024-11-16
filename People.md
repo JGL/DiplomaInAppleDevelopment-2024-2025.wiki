@@ -8,13 +8,13 @@
 
 # Groups for Spatial One Team project:
 
-## Team 1 - Learn Tai Chi
+## Team 1
 
 1. Arin
 1. Elsa
 1. Shelly
 
-## Team 2 - Pack it up / Organisation
+## Team 2
 
 1. Bella
 1. Flynn
@@ -246,3 +246,15 @@
 - Favourite book at the moment? TBC - haven't found a favourite book yet..
 - Favourite artist at the moment: Nigel Xavier
 - Favourite thing to do at the moment: Sleep
+
+## Ezra Mackay (Ever)
+
+- aka Gentlemen Bastard
+- How to you want people to address you? Ezra or Ever
+- How are you feeling today? good
+- What course are you doing at UAL? BA Fine Art at CSM
+- Favourite song at the moment? Angels Landing by Kr!z (https://www.youtube.com/watch?v=s305MiruXyc)
+- Favourite book at the moment? The Celestine Prophecy by James Redfield
+- Favourite artist at the moment: Ly Leona
+- Favourite film at the moment: Twilight
+- Favourite thing to do at the moment: Watch Cartoon Network
