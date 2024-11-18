@@ -8,7 +8,7 @@
 
 # Groups for Spatial One Team project:
 
-## Team 1 - Tai Chi Meditation with Hands
+## Team 1 - Meditation with Hand Movements (Tai Chi-inspired)
 
 1. Arin
 1. Elsa
