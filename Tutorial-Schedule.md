@@ -52,11 +52,11 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 
 ## Monday 25th November 2024 (week 48 of 52)
 
-1. 1030-1050: Idil
-2. 1100-1120: Arin
-3. 1130-1150: Bella
-4. 1200-1220: Bilan
-5. 1230-1250: Elliot
+1. ~~1030-1050: Idil~~
+2. ~~1100-1120: Arin~~
+3. ~~1130-1150: Bella~~
+4. ~~1200-1220: Bilan~~
+5. ~~1230-1250: Elliot~~
 
 ## Monday 2nd December 2024 (week 49 of 52)
 
