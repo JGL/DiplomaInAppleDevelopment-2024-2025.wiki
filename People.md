@@ -183,14 +183,13 @@
 
 ## Jack Brodie
 
-- aka TBC - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
-- How to you want people to address you? TBC
-- How are you feeling today? TBC
+- aka Intellectual Wizard
+- How to you want people to address you? Jack
+- How are you feeling today? decent
 - What course are you doing at UAL? BA Graphic Design at Camberwell
-- Favourite song at the moment? TBC
-- Favourite book at the moment? TBC
-- Favourite artist at the moment: TBC
-- Favourite thing to do at the moment: TBC
+- Favourite song at the moment? kwes e - juggin
+- Favourite artist at the moment: rohtko
+- Favourite thing to do at the moment: making beats
 
 ## Elliot Strebel
 
