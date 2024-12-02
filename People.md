@@ -187,8 +187,8 @@
 - How to you want people to address you? Jack
 - How are you feeling today? decent
 - What course are you doing at UAL? BA Graphic Design at Camberwell
-- Favourite song at the moment? kwes e - juggin
-- Favourite artist at the moment: rohtko
+- Favourite song at the moment? [kwes e - juggin](https://www.youtube.com/watch?v=pnF-rCn43xQ)
+- Favourite artist at the moment: [Mark Rothko](https://en.wikipedia.org/wiki/Mark_Rothko)
 - Favourite thing to do at the moment: making beats
 
 ## Elliot Strebel
