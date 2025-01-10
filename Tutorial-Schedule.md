@@ -2,70 +2,6 @@ Tutorials are one-to-one meetings between academic staff and students to cover a
 
 Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https://ual-cci.slack.com) and will be 20 minutes long. Please find a detailed schedule below:
 
-## ~~Monday 7th October 2024 (week 41 of 52)~~
-
-1. ~~1030-1050: Arin~~
-2. ~~1100-1120: Bella~~
-3. ~~1130-1150: Bilan~~
-4. ~~1200-1220: Celina~~
-5. ~~1230-1250: Elliot~~
-
-## ~~Monday 21st October 2024 (week 43 of 52)~~
-
-1. ~~1030-1050: Elsa~~
-2. ~~1100-1120: Flynn~~
-3. ~~1130-1150: Jack~~
-4. ~~1200-1220: Kalia~~
-5. ~~1230-1250: Ezra~~
-
-## ~~Monday 28th October 2024 (week 44 of 52)~~
-
-1. ~~1030-1050: Qing~~
-2. ~~1100-1120: Rosa~~
-3. ~~1130-1150: Ruby~~
-4. ~~1200-1220: Shelly~~
-5. ~~1230-1250: Coco~~
-
-## Monday 4th November 2024 (week 45 of 52)
-
-1. ~~1030-1050: Idil~~
-2. ~~1100-1120: Arin~~
-3. ~~1130-1150: Bella~~
-4. ~~1200-1220: Bilan~~
-5. ~~1230-1250: Elliot~~
-
-## Monday 11th November 2024 (week 46 of 52)
-
-1. ~~1030-1050: Elsa~~
-2. ~~1100-1120: Flynn~~
-3. ~~1130-1150: Jack~~
-4. ~~1200-1220: Kalia~~
-5. ~~1230-1250: Ezra~~
-
-## Monday 18th November 2024 (week 47 of 52)
-
-1. ~~1030-1050: Qing~~
-2. ~~1100-1120: Rosa~~
-3. ~~1130-1150: Ruby~~
-4. ~~1200-1220: Shelly~~
-5. ~~1230-1250: Coco~~
-
-## Monday 25th November 2024 (week 48 of 52)
-
-1. ~~1030-1050: Idil~~
-2. ~~1100-1120: Arin~~
-3. ~~1130-1150: Bella~~
-4. ~~1200-1220: Bilan~~
-5. ~~1230-1250: Elliot~~
-
-## Monday 2nd December 2024 (week 49 of 52)
-
-1. 1030-1050: ~~Elsa~~
-2. 1100-1120: ~~Flynn~~
-3. 1130-1150: ~~Jack~~
-4. 1200-1220: ~~Kalia~~
-5. 1230-1250: ~~Ezra~~
-
 ## Monday 13th January 2025 (week 3 of 52)
 
 1. 1030-1050: Qing
@@ -185,3 +121,69 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 3. 1130-1150: Jack
 4. 1200-1220: Kalia
 5. 1230-1250: Ezra
+
+#Completed
+
+## ~~Monday 7th October 2024 (week 41 of 52)~~
+
+1. ~~1030-1050: Arin~~
+2. ~~1100-1120: Bella~~
+3. ~~1130-1150: Bilan~~
+4. ~~1200-1220: Celina~~
+5. ~~1230-1250: Elliot~~
+
+## ~~Monday 21st October 2024 (week 43 of 52)~~
+
+1. ~~1030-1050: Elsa~~
+2. ~~1100-1120: Flynn~~
+3. ~~1130-1150: Jack~~
+4. ~~1200-1220: Kalia~~
+5. ~~1230-1250: Ezra~~
+
+## ~~Monday 28th October 2024 (week 44 of 52)~~
+
+1. ~~1030-1050: Qing~~
+2. ~~1100-1120: Rosa~~
+3. ~~1130-1150: Ruby~~
+4. ~~1200-1220: Shelly~~
+5. ~~1230-1250: Coco~~
+
+## Monday 4th November 2024 (week 45 of 52)
+
+1. ~~1030-1050: Idil~~
+2. ~~1100-1120: Arin~~
+3. ~~1130-1150: Bella~~
+4. ~~1200-1220: Bilan~~
+5. ~~1230-1250: Elliot~~
+
+## Monday 11th November 2024 (week 46 of 52)
+
+1. ~~1030-1050: Elsa~~
+2. ~~1100-1120: Flynn~~
+3. ~~1130-1150: Jack~~
+4. ~~1200-1220: Kalia~~
+5. ~~1230-1250: Ezra~~
+
+## Monday 18th November 2024 (week 47 of 52)
+
+1. ~~1030-1050: Qing~~
+2. ~~1100-1120: Rosa~~
+3. ~~1130-1150: Ruby~~
+4. ~~1200-1220: Shelly~~
+5. ~~1230-1250: Coco~~
+
+## Monday 25th November 2024 (week 48 of 52)
+
+1. ~~1030-1050: Idil~~
+2. ~~1100-1120: Arin~~
+3. ~~1130-1150: Bella~~
+4. ~~1200-1220: Bilan~~
+5. ~~1230-1250: Elliot~~
+
+## Monday 2nd December 2024 (week 49 of 52)
+
+1. ~~1030-1050: Elsa~~
+2. ~~1100-1120: Flynn~~
+3. ~~1130-1150: Jack~~
+4. ~~1200-1220: Kalia~~
+5. ~~1230-1250: Ezra~~
