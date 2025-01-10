@@ -122,7 +122,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 4. 1200-1220: Kalia
 5. 1230-1250: Ezra
 
-#Completed
+# Completed:
 
 ## ~~Monday 7th October 2024 (week 41 of 52)~~
 
