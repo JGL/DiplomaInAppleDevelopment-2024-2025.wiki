@@ -2,14 +2,6 @@ Tutorials are one-to-one meetings between academic staff and students to cover a
 
 Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https://ual-cci.slack.com) and will be 20 minutes long. Please find a detailed schedule below:
 
-## Monday 13th January 2025 (week 3 of 52)
-
-1. 1030-1050: Qing
-2. 1100-1120: Rosa
-3. 1130-1150: Ruby
-4. 1200-1220: Shelly
-5. 1230-1250: Coco
-
 ## Monday 20th January 2025 (week 4 of 52)
 
 1. 1030-1050: Idil
@@ -187,3 +179,11 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 3. ~~1130-1150: Jack~~
 4. ~~1200-1220: Kalia~~
 5. ~~1230-1250: Ezra~~
+
+## Monday 13th January 2025 (week 3 of 52)
+
+1. ~~1030-1050: Qing~~
+2. ~~1100-1120: Rosa~~
+3. ~~1130-1150: Ruby~~
+4. ~~1200-1220: Shelly~~
+5. ~~1230-1250: Coco~~
