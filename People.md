@@ -92,17 +92,6 @@
 - Favourite artist at the moment: [Khalil Fong](https://en.wikipedia.org/wiki/Khalil_Fong)
 - Favourite thing to do at the moment: Laying Around
 
-## Glendon Xu
-
-- aka TBC - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
-- How to you want people to address you? TBC
-- How are you feeling today? TBC
-- What course are you doing at UAL? BA Graphic and Media Design at LCC
-- Favourite song at the moment? TBC
-- Favourite book at the moment? TBC
-- Favourite artist at the moment: TBC
-- Favourite thing to do at the moment: TBC
-
 ## Shelly Galpert
 
 - aka B-loved Dreamer - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
@@ -157,7 +146,6 @@
 - Favourite book at the moment? [The death of Vivek Oji by Akwaeke Emezi](https://en.wikipedia.org/wiki/The_Death_of_Vivek_Oji)
 - Favourite artist at the moment: [Alice Neel](https://www.aliceneel.com)
 - Favourite thing to do at the moment: make drawings :D
-
 
 ## Bella Bacon
 
