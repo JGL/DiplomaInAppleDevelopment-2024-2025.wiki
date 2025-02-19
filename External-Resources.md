@@ -1,9 +1,10 @@
 ### Useful websites
 
-* [Step into Vision by Joseph Simpson](https://stepinto.vision)
+* [Sadao Tokuyama has a whole series of useful examples on his GitHub](https://github.com/tokufxug)
 * [visionOS GitHub gist examples by Matt Pfeiffer](https://gist.github.com/Matt54)
-* [Hacking with Swift](https://www.hackingwithswift.com)
 * [Make it Spatial from Create with Swift](https://www.createwithswift.com/make-it-spatial/)
+* [Step into Vision by Joseph Simpson](https://stepinto.vision)
+* [Hacking with Swift](https://www.hackingwithswift.com)
 * [visionOS Examples by Ivan Campos](https://github.com/IvanCampos/visionOS-examples)
 * [List of interesting visionOS apps by Phil Traut](https://spatial-apps.com)
 * [Tim Mitra's GitHub of useful visionOS resources](https://github.com/timmitra/visionosresources)]
