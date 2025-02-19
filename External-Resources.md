@@ -1,3 +1,14 @@
+### Useful websites
+
+* [Step into Vision by Joseph Simpson](https://stepinto.vision)
+* [visionOS GitHub gist examples by Matt Pfeiffer)(https://gist.github.com/Matt54)
+* [Hacking with Swift](https://www.hackingwithswift.com)
+* [Make it Spatial from Create with Swift](https://www.createwithswift.com/make-it-spatial/)
+* [visionOS Examples by Ivan Campos](https://github.com/IvanCampos/visionOS-examples)
+* [List of interesting visionOS apps by Phil Traut](https://spatial-apps.com)
+* [Tim Mitra's GitHub of useful visionOS resources](https://github.com/timmitra/visionosresources)]
+* [Tom Krikorian's GitHub of awesome visionOS resources](https://github.com/tomkrikorian/awesome-visionOS)
+
 ### Apple Textbooks
 
 In the Coding units, we'll begin by working through the official Apple textbook "Develop in Swift Fundamentals", which is part of the [Apple Develop in Swift Curriculum](https://www.apple.com/uk/education/higher-education/app-development/).
