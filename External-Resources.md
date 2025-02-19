@@ -1,7 +1,7 @@
 ### Useful websites
 
 * [Step into Vision by Joseph Simpson](https://stepinto.vision)
-* [visionOS GitHub gist examples by Matt Pfeiffer)(https://gist.github.com/Matt54)
+* [visionOS GitHub gist examples by Matt Pfeiffer](https://gist.github.com/Matt54)
 * [Hacking with Swift](https://www.hackingwithswift.com)
 * [Make it Spatial from Create with Swift](https://www.createwithswift.com/make-it-spatial/)
 * [visionOS Examples by Ivan Campos](https://github.com/IvanCampos/visionOS-examples)
