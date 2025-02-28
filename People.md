@@ -6,34 +6,32 @@
 
 [An amazing playlist from Daniel Shiffman: "Git and GitHub for Poets"](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6ZF9C0YMKuns9sLDzK6zoiV).
 
-# Groups for Spatial One Team project:
+# Anchor Groups for Spatial Two solo projects:
 
-## Team 1 - Meditation with Hand Movements (Tai Chi-inspired)
+## Hand Anchor
 
 1. Arin
 1. Elsa
 1. Shelly
-
-## Team 2 - Pack It In / Organisation 
-
+1. Ruby
 1. Bella
-1. Flynn
-1. Ezra
-1. Coco
-
-## Team 3 - Virtual Pet
-
-1. Bilan
-1. Qing
 1. Jack
+
+## Image Anchor 
+
+1. Flynn
 1. Rosa
 
-## Team 4 - Spatial Wardrobe
+## Plane Anchor
+
+1. Idil
+1. Coco
+1. Kalia
+
+## Object Anchor
 
 1. Elliot
-1. Kalia
-1. Ruby
-1. Idil
+1. Qing
 
 # Individuals:
 
@@ -234,3 +232,32 @@
 - Favourite artist at the moment: Ly Leona
 - Favourite film at the moment: Twilight
 - Favourite thing to do at the moment: Watch Cartoon Network
+
+# Groups for Spatial One Team project:
+
+## Team 1 - Meditation with Hand Movements (Tai Chi-inspired)
+
+1. Arin
+1. Elsa
+1. Shelly
+
+## Team 2 - Pack It In / Organisation 
+
+1. Bella
+1. Flynn
+1. Ezra
+1. Coco
+
+## Team 3 - Virtual Pet
+
+1. Bilan
+1. Qing
+1. Jack
+1. Rosa
+
+## Team 4 - Spatial Wardrobe
+
+1. Elliot
+1. Kalia
+1. Ruby
+1. Idil
