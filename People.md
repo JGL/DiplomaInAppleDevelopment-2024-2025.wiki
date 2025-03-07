@@ -10,7 +10,7 @@
 
 ## Hand Anchor
 
-1. Arin
+1. Arin - magic 8 ball
 1. Elsa
 1. Shelly
 1. Ruby
