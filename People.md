@@ -8,8 +8,6 @@
 
 # Anchor Groups for Spatial Two solo projects:
 
-1. Bilan?
-
 ## Hand Anchor
 
 1. Arin
@@ -18,6 +16,7 @@
 1. Ruby
 1. Bella
 1. Jack
+1. Bilan - touch the targets the quickest
 
 ## Image Anchor 
 
