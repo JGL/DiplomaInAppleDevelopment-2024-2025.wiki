@@ -14,14 +14,14 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 
 1. 1000-1030: Elsa
 2. 1030-1050: Qing
-3. 1100-1120: Rosa
+3. 1100-1120: Ezra
 4. 1130-1150: Ruby
 5. 1200-1220: Shelly
 6. 1230-1250: Coco
 2. 1400-1420: Flynn
 3. 1430-1550: Jack
 4. 1500-1520: Kalia
-5. 1530-1550: Ezra
+5. 1530-1550: Rosa
 
 ## Monday 17th March 2025 (week 12 of 52)
 
