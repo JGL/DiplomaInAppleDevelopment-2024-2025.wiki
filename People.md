@@ -31,7 +31,7 @@
 
 ## Object Anchor
 
-1. Elliot
+1. Elliot - Dolls House
 1. Qing
 
 # Individuals:
