@@ -4,10 +4,10 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 
 ## Friday 7th March 2025 (week 10 of 52)
 
-1. 1430-1450: Idil
+1. 1430-1450: Bilan
 2. 1500-1520: Arin
 3. 1530-1550: Bella
-4. 1600-1620: Bilan
+4. 1600-1620: Idil
 5. 1630-1650: Elliot
 
 ## Monday 10th March 2025 (week 11 of 52)
