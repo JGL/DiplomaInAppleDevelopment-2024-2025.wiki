@@ -14,7 +14,7 @@
 1. Elsa
 1. Shelly
 1. Ruby
-1. Bella
+1. Bella - sculpting clay
 1. Jack
 1. Bilan - touch the targets the quickest
 
