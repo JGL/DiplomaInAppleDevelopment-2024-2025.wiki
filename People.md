@@ -21,7 +21,7 @@
 
 ## Image Anchor 
 
-1. Flynn
+1. Flynn - card interaction
 1. Rosa
 
 ## Plane Anchor
