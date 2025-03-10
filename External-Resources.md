@@ -11,7 +11,9 @@
 * [Tom Krikorian's GitHub of awesome visionOS resources](https://github.com/tomkrikorian/awesome-visionOS)
 * [Donovan's Vision Blog - goes through the creation of a Jenga style game](https://vision.rodeo)
 * [Sarang Borude's YouTube channel with interesting visionOS demos](https://www.youtube.com/@sarangborude8260) - [also his GitHub is here](https://github.com/sarangborude)
-* [HandVector](https://github.com/XanderXu/HandVector) is very useful for detecting hand gestures
+* [HandVector](https://github.com/XanderXu/HandVector) is very useful for detecting and saving hand gestures
+* [Demonstration of a hoover game](https://github.com/gonchar/VisionProVacuumDemo) from [Sergey Gonchar](https://github.com/gonchar/)
+* [PlanePlopper](https://github.com/daniloc/PlanePlopper) a useful demo of how to put content onto horizontal planes - the same user also has this useful demo of [how ECS works in RealityKit](https://github.com/daniloc/MyFirstECS)
 
 ### Apple Textbooks
 
