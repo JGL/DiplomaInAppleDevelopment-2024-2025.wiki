@@ -27,7 +27,7 @@
 ## Plane Anchor
 
 1. Idil
-1. Coco
+1. Coco - burn everything!
 1. Kalia
 
 ## Object Anchor
