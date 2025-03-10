@@ -28,7 +28,7 @@
 
 1. Idil
 1. Coco - burn everything!
-1. Kalia
+1. Kalia - drawn on different surfaces
 
 ## Object Anchor
 
