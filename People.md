@@ -22,13 +22,13 @@
 ## Image Anchor 
 
 1. Flynn - card interaction
-1. Rosa
+1. Rosa - 3D portfolio app
 
 ## Plane Anchor
 
 1. Idil
 1. Coco - burn everything!
-1. Kalia - drawn on different surfaces
+1. Kalia - draw on different surfaces
 
 ## Object Anchor
 
