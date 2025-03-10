@@ -15,7 +15,7 @@
 1. Shelly - swat away things with bat
 1. Ruby - where's wally
 1. Bella - sculpting clay
-1. Jack
+1. Jack - finger synth
 1. Bilan - touch the targets the quickest
 1. Qing - dragon seeking ruler / find the hidden object
 
