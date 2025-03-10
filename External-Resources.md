@@ -1,5 +1,6 @@
 ### Useful websites
 
+* [An example of how to search GitHub for specific code, in Swift](https://github.com/search?q=CollisionGroup+CollisionComponent+realityview+language%3ASwift+&type=code)
 * [Sadao Tokuyama has a whole series of useful examples on his GitHub](https://github.com/tokufxug)
 * [visionOS GitHub gist examples by Matt Pfeiffer](https://gist.github.com/Matt54)
 * [Make it Spatial from Create with Swift](https://www.createwithswift.com/make-it-spatial/)
