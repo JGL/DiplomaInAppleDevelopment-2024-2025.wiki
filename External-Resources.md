@@ -15,6 +15,7 @@
 * [HandVector](https://github.com/XanderXu/HandVector) is very useful for detecting and saving hand gestures
 * [Demonstration of a hoover game](https://github.com/gonchar/VisionProVacuumDemo) from [Sergey Gonchar](https://github.com/gonchar/)
 * [PlanePlopper](https://github.com/daniloc/PlanePlopper) a useful demo of how to put content onto horizontal planes - the same user also has this useful demo of [how ECS works in RealityKit](https://github.com/daniloc/MyFirstECS)
+* Two repositories of 30 day challenges from [Hattori Satoshi](): [first 30 days](https://github.com/satoshi0212/visionOS_30Days) and the [second 30 day challenge](https://github.com/satoshi0212/visionOS_2_30Days)
 
 ### Apple Textbooks
 
