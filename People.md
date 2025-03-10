@@ -17,6 +17,7 @@
 1. Bella - sculpting clay
 1. Jack
 1. Bilan - touch the targets the quickest
+1. Qing - dragon seeking ruler / find the hidden object
 
 ## Image Anchor 
 
@@ -32,7 +33,6 @@
 ## Object Anchor
 
 1. Elliot - Dolls House
-1. Qing
 
 # Individuals:
 
