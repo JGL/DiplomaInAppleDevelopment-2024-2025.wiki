@@ -10,6 +10,8 @@
 * [Tim Mitra's GitHub of useful visionOS resources](https://github.com/timmitra/visionosresources)
 * [Tom Krikorian's GitHub of awesome visionOS resources](https://github.com/tomkrikorian/awesome-visionOS)
 * [Donovan's Vision Blog - goes through the creation of a Jenga style game](https://vision.rodeo)
+* [Sarang Borude's YouTube channel with interesting visionOS demos](https://www.youtube.com/@sarangborude8260) - [also his GitHub is here](https://github.com/sarangborude)
+* [HandVector](https://github.com/XanderXu/HandVector) is very useful for detecting hand gestures
 
 ### Apple Textbooks
 
