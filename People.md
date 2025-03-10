@@ -12,7 +12,7 @@
 
 1. Arin - magic 8 ball
 1. Elsa - "rock, paper, scissors" on steroids
-1. Shelly
+1. Shelly - swat away things with bat
 1. Ruby - where's wally
 1. Bella - sculpting clay
 1. Jack
