@@ -14,7 +14,7 @@
 1. Elsa - "rock, paper, scissors" on steroids
 1. Shelly - swat away things with bat
 1. Ruby - where's wally
-1. Bella - sculpting clay
+1. Bella - painting
 1. Jack - finger synth
 1. Bilan - touch the targets the quickest
 1. Qing - dragon seeking ruler / find the hidden object
@@ -222,18 +222,6 @@
 - Favourite artist at the moment: Nigel Xavier
 - Favourite thing to do at the moment: Sleep
 
-## Ezra Mackay (Ever)
-
-- aka Gentlemen Bastard
-- How to you want people to address you? Ezra or Ever
-- How are you feeling today? good
-- What course are you doing at UAL? BA Fine Art at CSM
-- Favourite song at the moment? Angels Landing by Kr!z (https://www.youtube.com/watch?v=s305MiruXyc)
-- Favourite book at the moment? The Celestine Prophecy by James Redfield
-- Favourite artist at the moment: Ly Leona
-- Favourite film at the moment: Twilight
-- Favourite thing to do at the moment: Watch Cartoon Network
-
 # Groups for Spatial One Team project:
 
 ## Team 1 - Meditation with Hand Movements (Tai Chi-inspired)
@@ -262,3 +250,16 @@
 1. Kalia
 1. Ruby
 1. Idil
+
+Left course:
+## Ezra Mackay (Ever)
+
+- aka Gentlemen Bastard
+- How to you want people to address you? Ezra or Ever
+- How are you feeling today? good
+- What course are you doing at UAL? BA Fine Art at CSM
+- Favourite song at the moment? Angels Landing by Kr!z (https://www.youtube.com/watch?v=s305MiruXyc)
+- Favourite book at the moment? The Celestine Prophecy by James Redfield
+- Favourite artist at the moment: Ly Leona
+- Favourite film at the moment: Twilight
+- Favourite thing to do at the moment: Watch Cartoon Network
