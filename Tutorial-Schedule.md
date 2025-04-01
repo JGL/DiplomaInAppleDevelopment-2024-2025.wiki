@@ -8,55 +8,55 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 2. 1100-1120: Flynn
 3. 1130-1150: Jack
 4. 1200-1220: Kalia
-5. 1230-1250: Ezra
+5. 1230-1250: Qing
 
 ## Monday 28th April 2025 (week 18 of 52)
 
-1. 1030-1050: Qing
-2. 1100-1120: Rosa
-3. 1130-1150: Ruby
-4. 1200-1220: Shelly
-5. 1230-1250: Coco
+1. 1030-1050: Rosa
+2. 1100-1120: Ruby
+3. 1130-1150: Shelly
+4. 1200-1220: Coco
+5. 1230-1250: Idil
 
 ## Monday 12th May 2025 (week 20 of 52)
 
-1. 1030-1050: Idil
-2. 1100-1120: Arin
-3. 1130-1150: Bella
-4. 1200-1220: Bilan
-5. 1230-1250: Elliot
+1. 1030-1050: Arin
+2. 1100-1120: Bella
+3. 1130-1150: Bilan
+4. 1200-1220: Elliot
+5. 1230-1250: Elsa
 
 ## Monday 19th May 2025 (week 21 of 52)
 
-1. 1030-1050: Elsa
-2. 1100-1120: Flynn
-3. 1130-1150: Jack
-4. 1200-1220: Kalia
-5. 1230-1250: Ezra
+1. 1030-1050: Flynn
+2. 1100-1120: Jack
+3. 1130-1150: Kalia
+4. 1200-1220: Qing
+5. 1230-1250: Rosa
 
 ## Monday 2nd June 2025 (week 23 of 52)
 
-1. 1030-1050: Qing
-2. 1100-1120: Rosa
-3. 1130-1150: Ruby
-4. 1200-1220: Shelly
-5. 1230-1250: Coco
+1. 1030-1050: Ruby
+2. 1100-1120: Shelly
+3. 1130-1150: Coco
+4. 1200-1220: Idil
+5. 1230-1250: Arin
 
 ## Monday 9th June 2025 (week 24 of 52)
 
-1. 1030-1050: Idil
-2. 1100-1120: Arin
-3. 1130-1150: Bella
-4. 1200-1220: Bilan
-5. 1230-1250: Elliot
+1. 1030-1050: Bella
+2. 1100-1120: Bilan
+3. 1130-1150: Elliot
+4. 1200-1220: Elsa
+5. 1230-1250: Flynn
 
 ## Monday 16th June 2025 (week 25 of 52)
 
-1. 1030-1050: Elsa
-2. 1100-1120: Flynn
-3. 1130-1150: Jack
-4. 1200-1220: Kalia
-5. 1230-1250: Ezra
+1. 1030-1050: Jack
+2. 1100-1120: Kalia
+3. 1130-1150: Qing
+4. 1200-1220: Rosa
+5. 1230-1250: Ruby
 
 # Completed:
 
