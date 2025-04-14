@@ -18,6 +18,7 @@
 1. Jack - finger synth
 1. Bilan - touch the targets the quickest
 1. Qing - dragon seeking ruler / find the hidden object
+1. Kalia - ~draw on different surfaces~ Stack up Game - 3D shape fitting
 
 ## Image Anchor 
 
@@ -28,7 +29,6 @@
 
 1. Idil
 1. Coco - burn everything!
-1. Kalia - draw on different surfaces
 
 ## Object Anchor
 
