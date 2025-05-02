@@ -4,11 +4,11 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 
 ## Monday 12th May 2025 (week 20 of 52)
 
-1. 1030-1050: Arin
-2. 1100-1120: Bella
-3. 1130-1150: Bilan
-4. 1200-1220: Elliot
-5. 1230-1250: Elsa
+1. 1130-1150: Arin
+2. 1200-1220: Bella
+3. 1230-1300: Bilan
+4. 1300-1320: Elliot
+5. 1330-1350: Elsa
 
 ## Monday 19th May 2025 (week 21 of 52)
 
