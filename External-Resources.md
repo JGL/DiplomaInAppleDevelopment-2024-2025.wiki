@@ -19,6 +19,7 @@
 * [Gesture with physics and sound effects cube demo by Doug Holland](https://github.com/dougholland/Cubes)
 * [Lots of VisionOS and SwiftUI and MLX articles by Rudrank Riyam](https://www.rudrank.com/tag/visionos/)
 * [John Haney](https://github.com/johnhaney?tab=repositories) has several useful GitHub repositories: [HandGesture is a Swift Package for visionOS giving an API for capturing hand movements in a semantic way without having to code and manage the details of HandAnchors from ARKit](https://github.com/johnhaney/HandGesture), [HandGesture uses another of his projects, ARUnderstanding to make recognising Hand Gestures easy](https://github.com/johnhaney/ARUnderstanding), [a great series of demo apps](https://github.com/johnhaney/ARKitVision) and finally a [TargetPractice](https://github.com/johnhaney/TargetPractice) app.
+* [Gregory Wieber](http://gregorywieber.com) has a great [YouTube channel about making immersive experiences for Vision Pro, using Blender and lots of shader work](https://www.youtube.com/@dreamwieber).
 
 ### Apple Textbooks
 
