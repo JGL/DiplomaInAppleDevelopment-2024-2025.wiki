@@ -24,10 +24,10 @@
 
 1. Flynn - card interaction
 1. Rosa - 3D portfolio app
+1. Idil - educational cave painting
 
 ## Plane Anchor
 
-1. Idil
 1. Coco - burn everything!
 
 ## Object Anchor
