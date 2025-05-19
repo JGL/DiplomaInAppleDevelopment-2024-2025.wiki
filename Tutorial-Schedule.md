@@ -8,7 +8,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 2. 1100-1120: Jack
 3. 1130-1150: Kalia
 4. 1200-1220: Qing
-5. 1230-1250: Rosa
+5. 1230-1250: Bella
 
 ## Monday 2nd June 2025 (week 23 of 52)
 
@@ -20,7 +20,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 
 ## Monday 9th June 2025 (week 24 of 52)
 
-1. 1030-1050: Bella
+1. 1030-1050: Rosa
 2. 1100-1120: Bilan
 3. 1130-1150: Elliot
 4. 1200-1220: Elsa
