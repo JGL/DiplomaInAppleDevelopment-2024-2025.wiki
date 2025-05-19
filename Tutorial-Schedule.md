@@ -8,31 +8,31 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 2. 1100-1120: Jack
 3. 1130-1150: Kalia
 4. 1200-1220: Qing
-5. 1230-1250: Bella
+5. 1230-1250: Bella - last one!
 
 ## Monday 2nd June 2025 (week 23 of 52)
 
 1. 1030-1050: Ruby
-2. 1100-1120: Shelly
-3. 1130-1150: Coco
-4. 1200-1220: Idil
-5. 1230-1250: Arin
+2. 1100-1120: Shelly - last one!
+3. 1130-1150: Coco - last one!
+4. 1200-1220: Idil - last one!
+5. 1230-1250: Arin - last one!
 
 ## Monday 9th June 2025 (week 24 of 52)
 
 1. 1030-1050: Rosa
-2. 1100-1120: Bilan
-3. 1130-1150: Elliot
-4. 1200-1220: Elsa
-5. 1230-1250: Flynn
+2. 1100-1120: Bilan - last one!
+3. 1130-1150: Elliot - last one!
+4. 1200-1220: Elsa - last one!
+5. 1230-1250: Flynn - last one!
 
 ## Monday 16th June 2025 (week 25 of 52)
 
-1. 1030-1050: Jack
-2. 1100-1120: Kalia
-3. 1130-1150: Qing
-4. 1200-1220: Rosa
-5. 1230-1250: Ruby
+1. 1030-1050: Jack - last one!
+2. 1100-1120: Kalia - last one!
+3. 1130-1150: Qing - last one!
+4. 1200-1220: Rosa - last one!
+5. 1230-1250: Ruby - last one!
 
 # Completed:
 
